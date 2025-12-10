@@ -1,0 +1,20 @@
+/* index.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://assets.nflxext.com/ffe/siteui/vlv3/9c2d5c15-7a9a-4cc7-a8f3-7c77c2e4d7b7/web/BR-pt-20240520-popsignuptwoweeks-perspective_alpha_website_large.jpg")
+      no-repeat center center / cover;
+      
+
+  min-height: 100vh;
+  color: #fff;
+}
